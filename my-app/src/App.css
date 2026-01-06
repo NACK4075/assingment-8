@@ -1,0 +1,10 @@
+.app{
+  text-align: center;
+  padding: 0px 10px
+}
+main{
+  max-width: 1200px;
+  min-height: 90vh;
+  margin: auto;
+  padding: 10px;
+}
